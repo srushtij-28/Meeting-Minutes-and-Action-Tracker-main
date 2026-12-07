@@ -1,0 +1,27 @@
+Features:
+Schedule and record meetings.
+Store meeting date, time, location, and participants.
+Add agenda items and discussion notes.
+Assign action items to participants.
+Set task deadlines and priorities.
+Track tasks as Pending, In Progress, or Completed.
+Search meetings and action items.
+View overdue tasks.
+Generate meeting and task reports.
+Store data in JSON files.
+
+1. Folder Structure:
+Meeting_Action_Tracker/
+│
+├── main.py
+├── meeting_manager.py
+├── storage.py
+├── validators.py
+│
+├── data/
+│   ├── meetings.json
+│   └── tasks.json
+│
+├── requirements.txt
+├── .gitignore
+└── README.md
